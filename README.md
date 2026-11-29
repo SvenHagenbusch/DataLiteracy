@@ -25,3 +25,7 @@
 * **Concept:** Analyze Movebank trajectories annotated with meteorological data from ECMWF through Env-DATA. Examine crosswind drift alongside telemetry dropouts.
 * **Data Literacy focus:** Missing not at random (MNAR). Solar-powered GPS trackers may transmit less frequently during overcast or stormy weather, omitting wind-driven detours from the data.
 * **Falsifiable hypothesis:** Intervals between consecutive GPS fixes increase during cloud cover or storms, causing unadjusted trajectory calculations to underestimate flight distances. The hypothesis is falsified if sampling rates do not vary with weather conditions.
+
+### 5. Is climate change affecting bird migration (timing, routes)?
+* **Concept:** Search moving data from 2-3 bird species in Movebank over 10-15 years and see if there are changes.
+* How have the migration timing and geographical routes of selected migratory bird species changed over the past 10–15 years, and to what extent are these changes associated with climate conditions?
