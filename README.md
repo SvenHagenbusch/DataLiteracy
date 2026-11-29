@@ -29,3 +29,5 @@
 ### 5. Is climate change affecting bird migration (timing, routes)?
 * **Concept:** Search moving data from 2-3 bird species in Movebank over 10-15 years and see if there are changes.
 * How have the migration timing and geographical routes of selected migratory bird species changed over the past 10–15 years, and to what extent are these changes associated with climate conditions?
+* Birds: White stork (Ciconia ciconia); Common cuckoo (Cuculus canorus); Barn swallow (Hirundo rustica); European honey buzzard (Pernis apivorus)
+* 
