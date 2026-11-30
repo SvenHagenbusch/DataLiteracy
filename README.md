@@ -32,3 +32,15 @@
 * Also get some historical climate data
 * Birds: White stork (Ciconia ciconia); Common cuckoo (Cuculus canorus); Barn swallow (Hirundo rustica); European honey buzzard (Pernis apivorus)
 * Spatial analysis of changes in migration routes, Start and arrival time of migration, What was temperature at the times...
+
+### 6. How much of animal behaviour do we miss when we don't collect data continuously?
+- **Concept:** pick several dataset of distinct animals from Movebank and analyse their movement (distance, movement speed, activity patterns, rout complexity etc.) for each of them we how would our conclusions about their movement change if we only tracked them every $x$ minutes for a few values of $x$
+- How well are we able to approximate the missing data?
+- We can take any datasets with movement data, for example Noctural Bats, Manta or any of the other species
+
+### 7. How much do we loose by averaging animals?
+- **Concept:** pick any dataset, preferably more for more species (Elephants, Bats, Mantas etc.), what happens when we analyse a population as one average animal, or clusters of similar animals, instead of looking at each individual
+- are there any clusters in the data? There should be (young animals probably move more than old, male vs female, food-rich area vs food-poor area...)
+- what about outliers? 
+
+> we can also combine a few ideas together, if they are too small on their own
