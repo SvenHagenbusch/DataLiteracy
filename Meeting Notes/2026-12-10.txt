@@ -1,0 +1,25 @@
+## Project Scope
+
+* Define the final research question and break it down into concrete subgoals.
+* Treat negative results as valid findings.
+* Apply novel computer science methods to address methodological gaps in existing ornithological studies, which often rely on simpler analytical techniques.
+
+## Subgoals
+
+* Detect whether any measurable effects exist in the data.
+* Compare patterns across day and night, different weeks, different months, and multiple years.
+* Create final visual outputs showing these differences, such as heatmaps or videos.
+
+## Analytical Dimensions
+
+* Examine how light conditions change over the course of the year.
+* e.g. use Christmas / December time as a focal period, supported by a baseline across the full year.
+* Clarify whether birds migrate in December.
+
+## Tasks Until Deadline
+
+* Inspect the dataset to evaluate whether the project idea is feasible.
+* Review existing literature for inspiration while selecting distinct methods.
+* Ask Andrew for feedback if needed.
+* Submit the README ahead of the deadline, for example on Wednesday evening.
+* Contact: andrew.millard@uni-tuebingen.de
